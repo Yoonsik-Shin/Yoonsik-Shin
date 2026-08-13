@@ -14,7 +14,7 @@
 
 프로젝트·경력·학습 이력을 통합 관리하는 풀스택 포트폴리오 플랫폼입니다. Java 21과 Spring Boot, Next.js를 기반으로 운영하며 Flyway, GitHub Actions, Argo CD를 사용합니다.
 
-#### Log Doctor · Private
+#### [Log Doctor](https://github.com/logDoctor/log-doctor)
 
 Azure 리소스의 관측성 누락, 로그 품질, 수집 비용과 보존 정책을 Microsoft Teams에서 진단하는 멀티테넌트 프로젝트입니다. Azure Durable Functions 기반 Agent와 FastAPI Provider, React Teams 앱으로 구성되며, 결정적 진단 규칙과 비동기 장애 복구 경계를 코드와 테스트로 검증했습니다.
 
@@ -38,7 +38,7 @@ I design and document systems around evidence that can be verified in source cod
 
 A full-stack portfolio platform for managing projects, career evidence, and study records. It runs on Java 21, Spring Boot, and Next.js, with Flyway, GitHub Actions, and Argo CD supporting its delivery workflow.
 
-#### Log Doctor · Private
+#### [Log Doctor](https://github.com/logDoctor/log-doctor)
 
 A multi-tenant Microsoft Teams application that diagnoses observability gaps, log quality, ingestion cost, and retention policies across Azure resources. It combines an Azure Durable Functions agent, a FastAPI provider, and a React Teams app, with deterministic diagnostic rules and asynchronous recovery boundaries verified through code and tests.
 
