@@ -8,6 +8,16 @@
 
 코드와 테스트로 확인할 수 있는 근거를 중심으로 설계하고 기록합니다.
 
+### 경력
+
+#### Backend & DevOps Engineer · 에듀테크 스타트업
+
+`2023.12 – 2025.10 · 1년 11개월`
+
+- Express 핵심 API와 NestJS BFF를 구축하고, AI 튜터 세션을 4개 학습 컨텍스트로 추상화해 Amazon SQS 및 MongoDB 트랜잭션과 연결했습니다.
+- SubmittedProblem 도메인을 CQRS로 리팩터링하고 6만 건 규모의 데이터 마이그레이션을 담당했습니다.
+- Spring Boot 3.2 백오피스와 공용 문제 조회 서비스를 단독 구축했으며, 약 9,500개 커밋 중 43%가량을 담당했습니다.
+
 ### 주요 프로젝트
 
 #### [Self Intro](https://github.com/Yoonsik-Shin/self-intro)
@@ -31,6 +41,16 @@ Azure 리소스의 관측성 누락, 로그 품질, 수집 비용과 보존 정�
 I am a backend engineer who looks beyond feature delivery to **data integrity, failure handling, and operational readiness**.
 
 I design and document systems around evidence that can be verified in source code and tests.
+
+### Experience
+
+#### Backend & DevOps Engineer · EdTech Startup
+
+`Dec 2023 – Oct 2025 · 1 year 11 months`
+
+- Built the core Express API and NestJS BFF, modeling AI tutor sessions across four learning contexts and integrating them with Amazon SQS and MongoDB transactions.
+- Refactored the SubmittedProblem domain toward CQRS and led a data migration covering approximately 60,000 records.
+- Independently built a Spring Boot 3.2 back-office service and a shared problem-query service, contributing about 43% of roughly 9,500 commits.
 
 ### Featured Projects
 
